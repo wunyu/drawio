@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="QMtNu4Wox3LHvTxh9RKH">
-    <mxGraphModel dx="1172" dy="622" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1406" dy="746" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -531,7 +531,7 @@
           <mxGeometry height="30" width="50" x="2150" y="1086.72" as="geometry" />
         </mxCell>
         <mxCell id="IPmKq9_Ow54XW7D6-StO-130" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=center;arcSize=9;dashed=1;" value="&lt;font style=&quot;color: rgb(51, 153, 255);&quot;&gt;&lt;u&gt;BigQuery&lt;/u&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="367.79" width="930" x="1340" y="1592.21" as="geometry" />
+          <mxGeometry height="320" width="930" x="1340" y="1640" as="geometry" />
         </mxCell>
         <mxCell id="IPmKq9_Ow54XW7D6-StO-132" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;align=left;verticalAlign=top;" value="refined dataset" vertex="1">
           <mxGeometry height="117.63" width="326.43" x="1556" y="1790" as="geometry" />
@@ -571,7 +571,7 @@
           <mxGeometry height="50" width="216" x="1358" y="1670" as="geometry" />
         </mxCell>
         <mxCell id="IPmKq9_Ow54XW7D6-StO-138" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=none;imageAspect=0;aspect=fixed;image=https://cdn4.iconfinder.com/data/icons/evil-icons-user-interface/64/clock-128.png" value="" vertex="1">
-          <mxGeometry height="34.42" width="34.42" x="1750" y="1692.86" as="geometry" />
+          <mxGeometry height="34.42" width="34.42" x="1556" y="1650" as="geometry" />
         </mxCell>
         <mxCell id="IPmKq9_Ow54XW7D6-StO-164" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Tables" vertex="1">
           <mxGeometry height="41" width="95.67" x="1750" y="1828.31" as="geometry" />
@@ -582,6 +582,15 @@
               <mxPoint x="1845.7" y="1854.2" />
             </Array>
           </mxGeometry>
+        </mxCell>
+        <mxCell id="IPmKq9_Ow54XW7D6-StO-171" edge="1" parent="1" source="IPmKq9_Ow54XW7D6-StO-170" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IPmKq9_Ow54XW7D6-StO-159">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IPmKq9_Ow54XW7D6-StO-172" edge="1" parent="1" source="IPmKq9_Ow54XW7D6-StO-170" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IPmKq9_Ow54XW7D6-StO-160">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IPmKq9_Ow54XW7D6-StO-170" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;align=center;verticalAlign=middle;" value="GitLab" vertex="1">
+          <mxGeometry height="50" width="216" x="1394" y="2030" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
